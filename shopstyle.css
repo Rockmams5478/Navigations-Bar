@@ -1,0 +1,88 @@
+:root {
+    --icon-color: #06302b;
+    --transparent-color: rgba(241, 247, 246, 0.2);
+    --icon-background-color: rgba(250, 254, 253, 0.2);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Playfair Display', sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(images/Wallpaper\ 0.4.jpg);
+}
+
+.navigation-container {
+    height: 80px;
+    width: 600px;
+    border-radius: 40px 40px 40px 40px;
+    display: flex;
+    border: none;
+    flex-direction: row;
+    background-color: var(--transparent-color);
+    position: absolute;
+    top: 0;
+    left: 32%;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8px;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    fill: #fff;
+    list-style: none;
+}
+
+.shopping-bag:hover {
+    fill: var(--icon-color);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--icon-background-color);
+}
+
+.shopping-cart:hover {
+    fill: var(--icon-color);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--icon-background-color);
+}
+
+.home:hover {
+    fill: var(--icon-color);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--icon-background-color);
+}
+
+.card-travel:hover {
+    fill: var(--icon-color);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--icon-background-color);
+}
+
+.settings:hover {
+    fill: var(--icon-color);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--icon-background-color);
+}
